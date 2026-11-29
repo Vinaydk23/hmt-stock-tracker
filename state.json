@@ -2331,7 +2331,7 @@
     }
   ],
   "last_success": "2026-11-29T20:59:28+05:30",
-  "failures": 1,
+  "failures": 2,
   "failure_notified": false,
   "scan_sequence": 480
 }

@@ -1699,14 +1699,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "failure:2026-11-29T15:13:25+05:30",
-      "type": "failure",
-      "time": "2026-11-29T15:13:25+05:30",
-      "failures": 3
-    }
-  ],
+  "pending": [],
   "sent": [
     "failure:2026-11-26T09:13:49+05:30",
     "1251:0:new launch",
@@ -1734,7 +1727,8 @@
     "1161:0:new launch",
     "1044:0:new launch",
     "687:0:new launch",
-    "686:0:new launch"
+    "686:0:new launch",
+    "failure:2026-11-29T15:13:25+05:30"
   ],
   "history": [
     {

@@ -1763,100 +1763,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1127:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-08T12:17:36+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1127",
-        "name": "HMT Vivek Quartz Green",
-        "url": "https://www.hmtwatches.in/product-1127-hmt-vivek-quartz-green",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Vivek",
-        "movement": "Quartz",
-        "first_seen": "2026-12-08T12:17:36+05:30",
-        "last_seen": "2026-12-08T12:17:36+05:30",
-        "last_checked": "2026-12-08T12:17:36+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1122:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-08T12:17:36+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1122",
-        "name": "HMT Vivek Quartz Black",
-        "url": "https://www.hmtwatches.in/product-1122-hmt-vivek-quartz-black",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Vivek",
-        "movement": "Quartz",
-        "first_seen": "2026-12-08T12:17:36+05:30",
-        "last_seen": "2026-12-08T12:17:36+05:30",
-        "last_checked": "2026-12-08T12:17:36+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1121:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-08T12:17:36+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1121",
-        "name": "HMT Vivek Quartz Blue",
-        "url": "https://www.hmtwatches.in/product-1121-hmt-vivek-quartz-blue",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Vivek",
-        "movement": "Quartz",
-        "first_seen": "2026-12-08T12:17:36+05:30",
-        "last_seen": "2026-12-08T12:17:36+05:30",
-        "last_checked": "2026-12-08T12:17:36+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1120:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-08T12:17:36+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1120",
-        "name": "HMT Vivek Quartz Silver",
-        "url": "https://www.hmtwatches.in/product-1120-hmt-vivek-quartz-silver",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Vivek",
-        "movement": "Quartz",
-        "first_seen": "2026-12-08T12:17:36+05:30",
-        "last_seen": "2026-12-08T12:17:36+05:30",
-        "last_checked": "2026-12-08T12:17:36+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "failure:2026-11-26T09:13:49+05:30",
     "1251:0:new launch",
@@ -1886,7 +1793,11 @@
     "687:0:new launch",
     "686:0:new launch",
     "failure:2026-11-29T15:13:25+05:30",
-    "failure:2026-11-29T21:33:01+05:30"
+    "failure:2026-11-29T21:33:01+05:30",
+    "1127:0:new launch",
+    "1122:0:new launch",
+    "1121:0:new launch",
+    "1120:0:new launch"
   ],
   "history": [
     {

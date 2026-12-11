@@ -1779,31 +1779,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "969:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-11T15:32:44+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "969",
-        "name": "HMT Kohinoor Quartz B Light Blue Matte",
-        "url": "https://www.hmtwatches.in/product-969-hmt-kohinoor-quartz-b-light-blue-matte",
-        "price": "2899",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-11T15:32:44+05:30",
-        "last_seen": "2026-12-11T15:32:44+05:30",
-        "last_checked": "2026-12-11T15:32:44+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "failure:2026-11-26T09:13:49+05:30",
     "1251:0:new launch",
@@ -1837,7 +1813,8 @@
     "1127:0:new launch",
     "1122:0:new launch",
     "1121:0:new launch",
-    "1120:0:new launch"
+    "1120:0:new launch",
+    "969:0:new launch"
   ],
   "history": [
     {
